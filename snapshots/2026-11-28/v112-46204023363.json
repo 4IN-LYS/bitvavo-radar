@@ -1,0 +1,113 @@
+{
+  "version": "v1.12-prospective-outcomes-research",
+  "evaluated_at_utc": "2026-11-28T23:57:11+00:00",
+  "cohorts": 13,
+  "market_horizons": 20976,
+  "unique_markets_fetched": 415,
+  "status_counts": {
+    "OBSERVED": 10991,
+    "NO_CLOSE_WITHIN_10M": 3742,
+    "NO_REFERENCE_PRICE": 5200,
+    "PENDING_HORIZON": 1043
+  },
+  "api_errors": {},
+  "by_horizon_and_group": {
+    "1": {
+      "CONTROL": {
+        "n": 801,
+        "avg_gross_return_pct": 0.35984,
+        "share_positive": 0.598,
+        "share_up_10pct": 0.00375
+      },
+      "OTHER": {
+        "n": 479,
+        "avg_gross_return_pct": 0.15735,
+        "share_positive": 0.51775,
+        "share_up_10pct": 0.00418
+      },
+      "SETUP": {
+        "n": 2172,
+        "avg_gross_return_pct": 0.16481,
+        "share_positive": 0.57689,
+        "share_up_10pct": 0.0
+      }
+    },
+    "4": {
+      "CONTROL": {
+        "n": 750,
+        "avg_gross_return_pct": 0.34419,
+        "share_positive": 0.57333,
+        "share_up_10pct": 0.01467
+      },
+      "OTHER": {
+        "n": 447,
+        "avg_gross_return_pct": 0.27389,
+        "share_positive": 0.51902,
+        "share_up_10pct": 0.01342
+      },
+      "SETUP": {
+        "n": 2105,
+        "avg_gross_return_pct": 0.03565,
+        "share_positive": 0.50879,
+        "share_up_10pct": 0.00285
+      }
+    },
+    "12": {
+      "CONTROL": {
+        "n": 603,
+        "avg_gross_return_pct": -0.01165,
+        "share_positive": 0.52239,
+        "share_up_10pct": 0.02488
+      },
+      "OTHER": {
+        "n": 352,
+        "avg_gross_return_pct": -0.2256,
+        "share_positive": 0.46591,
+        "share_up_10pct": 0.03977
+      },
+      "SETUP": {
+        "n": 1560,
+        "avg_gross_return_pct": 1.03763,
+        "share_positive": 0.60641,
+        "share_up_10pct": 0.0141
+      }
+    },
+    "24": {
+      "CONTROL": {
+        "n": 469,
+        "avg_gross_return_pct": -1.06058,
+        "share_positive": 0.35181,
+        "share_up_10pct": 0.03838
+      },
+      "OTHER": {
+        "n": 216,
+        "avg_gross_return_pct": -1.14169,
+        "share_positive": 0.37037,
+        "share_up_10pct": 0.03704
+      },
+      "SETUP": {
+        "n": 1037,
+        "avg_gross_return_pct": -0.68448,
+        "share_positive": 0.36837,
+        "share_up_10pct": 0.01832
+      }
+    }
+  },
+  "source_unknown_data_diagnostics": {
+    "LAST_5M_CANDLE_UNAVAILABLE_AT_SCAN": 684,
+    "OBSERVED_2H_BELOW_70_PERCENT": 325,
+    "REFERENCE_OR_VOLUME_BASELINE_UNAVAILABLE": 63
+  },
+  "source_unknown_with_reference_price": 388,
+  "hypothetical_round_trip_cost_bps": 60.0,
+  "limitations": [
+    "No backdated signal reconstruction: V1.11 snapshots are fixed before outcome observation",
+    "Only horizons already elapsed are considered; after-target candles never used",
+    "No close within 10min of target is UNKNOWN, not a zero return",
+    "No reference price or stale reference remains non-evaluable",
+    "Costs are a user-adjustable hypothetical scenario; spread/slippage/fills NOT measured",
+    "All-markets descriptive comparison is not a matched control or causal/predictive edge test",
+    "Repeated cohorts for the same market are correlated, not independent observations",
+    "Missing data and surveillance interval may bias the sample"
+  ]
+}
