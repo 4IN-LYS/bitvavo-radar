@@ -1,0 +1,27 @@
+{
+  "version": "v1.9.2-volume-precursor-experimental",
+  "source_scan_utc": "2026-12-12T14:50:57+00:00",
+  "observed_at_utc": "2026-12-12T14:53:37.413000+00:00",
+  "markets_requested": 337,
+  "markets_analyzed": 337,
+  "api_errors": {},
+  "status_counts": {
+    "UNKNOWN_DATA": 282,
+    "EARLY_VOLUME_ANOMALY": 2,
+    "PRICE_STABLE_VOLUME_SURGE": 2,
+    "THIN_OR_UNKNOWN_TURNOVER": 1,
+    "NO_EARLY_VOLUME_ANOMALY": 45,
+    "VOLUME_SPIKE_UNCONFIRMED": 2,
+    "LOW_15M_EUR_VOLUME": 2,
+    "PRICE_ALREADY_EXTENDED": 1
+  },
+  "selected_markets": [
+    "AAVE-EUR",
+    "ADA-EUR",
+    "AVAX-EUR",
+    "FET-EUR",
+    "LTC-EUR",
+    "VSN-EUR"
+  ],
+  "warning": "No buy signal. Volume is unsigned OHLCV; taker buy/sell pressure unknown. No forward validation."
+}
