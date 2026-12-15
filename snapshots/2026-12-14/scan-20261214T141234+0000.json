@@ -1,0 +1,36 @@
+{
+  "version": "v1.11.0-phase-research",
+  "parent_scan_utc": "2026-12-14T14:12:34+00:00",
+  "markets": 328,
+  "phase_counts": {
+    "ACTIVE_COMPRESSION_WATCH": 67,
+    "INSUFFICIENT_CANDLE_DATA": 204,
+    "NO_ACTIVE_SETUP": 22,
+    "BREAKOUT_START_WATCH": 11,
+    "RISING_COMPRESSION_WATCH": 9,
+    "EXTENSION_OR_LATE_MOVE": 3,
+    "COMPRESSION_WITH_EARLY_VOLUME": 1,
+    "DOWNSIDE_OR_REVERSAL_RISK": 3,
+    "COMPRESSION_WITH_STABLE_PRICE_VOLUME": 4,
+    "VOLUME_SURGE_UNCONFIRMED": 1,
+    "ISOLATED_VOLUME_SPIKE": 1,
+    "EARLY_VOLUME_WITHOUT_COMPRESSION": 2
+  },
+  "high_priority_research": 0,
+  "reference_prices_available": 134,
+  "future_outcomes_available": 0,
+  "outcome_horizons_hours": [
+    1,
+    4,
+    12,
+    24
+  ],
+  "limitations": [
+    "Research classification; high priority is NOT a trading or buy recommendation",
+    "V1.10 observations are later than candle context and cannot confirm past pressure",
+    "Two buy-heavy samples do not prove institutional accumulation or future gain",
+    "PENDING horizons are planned, NOT observed returns or guaranteed evaluations",
+    "Historical V1.9.1/1.9.2 time alignment does not imply live detection",
+    "Unknown/unobserved liquidity is not zero liquidity"
+  ]
+}
