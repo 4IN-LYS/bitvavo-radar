@@ -1,0 +1,16 @@
+{
+  "version": "v1.9.2-volume-precursor-experimental",
+  "source_scan_utc": "2026-12-20T23:36:56+00:00",
+  "observed_at_utc": "2026-12-20T23:39:50.912000+00:00",
+  "markets_requested": 355,
+  "markets_analyzed": 355,
+  "api_errors": {},
+  "status_counts": {
+    "LOW_15M_EUR_VOLUME": 4,
+    "UNKNOWN_DATA": 309,
+    "NO_EARLY_VOLUME_ANOMALY": 40,
+    "THIN_OR_UNKNOWN_TURNOVER": 2
+  },
+  "selected_markets": [],
+  "warning": "No buy signal. Volume is unsigned OHLCV; taker buy/sell pressure unknown. No forward validation."
+}
