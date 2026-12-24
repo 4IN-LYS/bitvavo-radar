@@ -1,0 +1,31 @@
+{
+  "version": "v1.9.2-volume-precursor-experimental",
+  "source_scan_utc": "2026-12-24T08:57:56+00:00",
+  "observed_at_utc": "2026-12-24T09:02:16.880000+00:00",
+  "markets_requested": 319,
+  "markets_analyzed": 317,
+  "api_errors": {
+    "SIGN-EUR": "TimeoutError: The read operation timed out",
+    "ZEN-EUR": "TimeoutError: The read operation timed out"
+  },
+  "status_counts": {
+    "UNKNOWN_DATA": 251,
+    "PRICE_STABLE_VOLUME_SURGE": 3,
+    "NO_EARLY_VOLUME_ANOMALY": 55,
+    "EARLY_VOLUME_ANOMALY": 3,
+    "VOLUME_SPIKE_UNCONFIRMED": 2,
+    "LOW_15M_EUR_VOLUME": 2,
+    "PRICE_ALREADY_EXTENDED": 1
+  },
+  "selected_markets": [
+    "ADA-EUR",
+    "C-EUR",
+    "CFG-EUR",
+    "DIA-EUR",
+    "PUMP-EUR",
+    "SENT-EUR",
+    "USELESS-EUR",
+    "XLM-EUR"
+  ],
+  "warning": "No buy signal. Volume is unsigned OHLCV; taker buy/sell pressure unknown. No forward validation."
+}
