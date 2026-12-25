@@ -1,0 +1,25 @@
+{
+  "version": "v1.9.2-volume-precursor-experimental",
+  "source_scan_utc": "2026-12-25T06:06:05+00:00",
+  "observed_at_utc": "2026-12-25T06:08:46.516000+00:00",
+  "markets_requested": 300,
+  "markets_analyzed": 300,
+  "api_errors": {},
+  "status_counts": {
+    "UNKNOWN_DATA": 267,
+    "EARLY_VOLUME_ANOMALY": 3,
+    "NO_EARLY_VOLUME_ANOMALY": 26,
+    "VOLUME_SPIKE_UNCONFIRMED": 1,
+    "PRICE_STABLE_VOLUME_SURGE": 3
+  },
+  "selected_markets": [
+    "ADA-EUR",
+    "CVC-EUR",
+    "HYPE-EUR",
+    "KAS-EUR",
+    "LINK-EUR",
+    "PLUME-EUR",
+    "XRP-EUR"
+  ],
+  "warning": "No buy signal. Volume is unsigned OHLCV; taker buy/sell pressure unknown. No forward validation."
+}
