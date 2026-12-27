@@ -1,0 +1,28 @@
+{
+  "version": "v1.9.2-volume-precursor-experimental",
+  "source_scan_utc": "2026-12-27T13:23:51+00:00",
+  "observed_at_utc": "2026-12-27T13:27:11.971000+00:00",
+  "markets_requested": 304,
+  "markets_analyzed": 304,
+  "api_errors": {},
+  "status_counts": {
+    "UNKNOWN_DATA": 262,
+    "NO_EARLY_VOLUME_ANOMALY": 31,
+    "VOLUME_SPIKE_UNCONFIRMED": 3,
+    "PRICE_DECLINING_WITH_VOLUME": 1,
+    "LOW_15M_EUR_VOLUME": 2,
+    "PRICE_STABLE_VOLUME_SURGE": 4,
+    "EARLY_VOLUME_ANOMALY": 1
+  },
+  "selected_markets": [
+    "ALT-EUR",
+    "COW-EUR",
+    "LPT-EUR",
+    "NEAR-EUR",
+    "SHIB-EUR",
+    "TAO-EUR",
+    "UNI-EUR",
+    "XLM-EUR"
+  ],
+  "warning": "No buy signal. Volume is unsigned OHLCV; taker buy/sell pressure unknown. No forward validation."
+}
