@@ -1,0 +1,23 @@
+{
+  "version": "v1.9.2-volume-precursor-experimental",
+  "source_scan_utc": "2027-01-01T06:58:58+00:00",
+  "observed_at_utc": "2027-01-01T07:02:55.612000+00:00",
+  "markets_requested": 329,
+  "markets_analyzed": 329,
+  "api_errors": {},
+  "status_counts": {
+    "UNKNOWN_DATA": 294,
+    "PRICE_ALREADY_EXTENDED": 3,
+    "NO_EARLY_VOLUME_ANOMALY": 27,
+    "PRICE_STABLE_VOLUME_SURGE": 2,
+    "VOLUME_SPIKE_UNCONFIRMED": 2,
+    "LOW_15M_EUR_VOLUME": 1
+  },
+  "selected_markets": [
+    "HYPE-EUR",
+    "ONDO-EUR",
+    "TURBO-EUR",
+    "WLFI-EUR"
+  ],
+  "warning": "No buy signal. Volume is unsigned OHLCV; taker buy/sell pressure unknown. No forward validation."
+}
