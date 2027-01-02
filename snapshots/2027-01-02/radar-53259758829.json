@@ -1,0 +1,28 @@
+{
+  "version": "v1.9.2-volume-precursor-experimental",
+  "source_scan_utc": "2027-01-02T06:25:01+00:00",
+  "observed_at_utc": "2027-01-02T06:27:35.933000+00:00",
+  "markets_requested": 362,
+  "markets_analyzed": 362,
+  "api_errors": {},
+  "status_counts": {
+    "UNKNOWN_DATA": 315,
+    "PRICE_STABLE_VOLUME_SURGE": 1,
+    "EARLY_VOLUME_ANOMALY": 4,
+    "NO_EARLY_VOLUME_ANOMALY": 35,
+    "PRICE_ALREADY_EXTENDED": 3,
+    "LOW_15M_EUR_VOLUME": 1,
+    "VOLUME_SPIKE_UNCONFIRMED": 2,
+    "PRICE_DECLINING_WITH_VOLUME": 1
+  },
+  "selected_markets": [
+    "AAVE-EUR",
+    "ACU-EUR",
+    "ALGO-EUR",
+    "FLUID-EUR",
+    "SAPIEN-EUR",
+    "USELESS-EUR",
+    "WLD-EUR"
+  ],
+  "warning": "No buy signal. Volume is unsigned OHLCV; taker buy/sell pressure unknown. No forward validation."
+}
